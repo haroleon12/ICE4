@@ -12,5 +12,8 @@ public class ProjectHaroleonLawrence {
 
     public static void main(String[] args) {
         System.out.println("Hello World!");
+        int a;
+        int b;
+        AddNumbers sum = new AddNumbers(5,7);
     }
 }
