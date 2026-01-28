@@ -11,10 +11,14 @@ package com.mycompany.projectharoleonlawrence;
 public class AddNumbers {
     int a;
     int b;
+    int c;
     
-    public AddNumbers(int a, int b) {
+    public AddNumbers() {}
+    
+    public AddNumbers(int a, int b, int c) {
         this.a = a;
         this.b = b;
+        this.c = c;
     }
     
     public void addition(int a, int b) {
